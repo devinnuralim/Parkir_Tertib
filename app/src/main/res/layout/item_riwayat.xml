@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#1E1E1E"
+    android:layout_marginBottom="1dp"
+    android:weightSum="7.5">
+
+    <TextView
+        android:id="@+id/tv_tanggal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:textColor="@android:color/white"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:text="20 Des"/>
+
+    <TextView
+        android:id="@+id/tv_plat_nomor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.3"
+        android:textColor="@android:color/white"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:text="AB 0000 AK"/>
+
+    <TextView
+        android:id="@+id/tv_lokasi"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.6"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <TextView
+        android:id="@+id/tv_jamMasuk"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:textColor="@android:color/white"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:text="14:50"/>
+
+    <TextView
+        android:id="@+id/tv_jamKeluar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:textColor="@android:color/white"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:text="-"/>
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textColor="@android:color/white"
+        android:textSize="9sp"
+        android:gravity="center"
+        android:text="Aktif"/>
+
+    <TextView
+        android:id="@+id/tv_biaya"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:textColor="#FFD700"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="Rp 0"/>
+
+</LinearLayout>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.parkirtertib.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+
+        <action
+            android:id="@+id/action_homeFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_lupaPasswordFragment"
+            app:destination="@id/lupaPasswordFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_profileFragment"
+            app:destination="@id/navigation_profil" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_riwayatFragment"
+            app:destination="@id/navigation_riwayat" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_formMasukFragment"
+            app:destination="@id/navigation_formMasuk" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_helpFragment"
+            app:destination="@id/helpFragment" />
+
+        <action
+            android:id="@+id/action_homeFragment_to_cariParkirFragment"
+            app:destination="@id/cariParkirFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cariParkirFragment"
+        android:name="com.example.parkirtertib.CariParkirFragment"
+        android:label="Cari Parkir"
+        tools:layout="@layout/fragment_cari_parkir" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.parkirtertib.SettingsFragment"
+        android:label="Pengaturan"
+        tools:layout="@layout/fragment_setting">
+        <action
+            android:id="@+id/action_settingsFragment_to_homeFragment"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_home"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_settingsFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/navigation_home"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/helpFragment"
+        android:name="com.example.parkirtertib.HelpFragment"
+        android:label="Bantuan"
+        tools:layout="@layout/fragment_help">
+        <action
+            android:id="@+id/action_helpFragment_to_homeFragment"
+            app:destination="@id/navigation_home" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.parkirtertib.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_lupaPasswordFragment"
+            app:destination="@id/lupaPasswordFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_home"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.parkirtertib.login.RegisterFragment"
+        android:label="Daftar"
+        tools:layout="@layout/fragment_register">
+        <action
+            android:id="@+id/action_registerFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_home"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lupaPasswordFragment"
+        android:name="com.example.parkirtertib.login.LupaPasswordFragment"
+        android:label="Lupa Password"
+        tools:layout="@layout/fragment_lupa_password">
+        <action
+            android:id="@+id/action_lupaPasswordFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profil"
+        android:name="com.example.parkirtertib.ProfilFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profil">
+        <action
+            android:id="@+id/action_profilFragment_to_editProfileFragment"
+            app:destination="@id/editProfileFragment" />
+        <action
+            android:id="@+id/action_profilFragment_to_riwayatFragment"
+            app:destination="@id/navigation_riwayat" />
+        <action
+            android:id="@+id/action_profilFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+        <action
+            android:id="@+id/action_profilFragment_to_helpFragment"
+            app:destination="@id/helpFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_riwayat"
+        android:name="com.example.parkirtertib.RiwayatFragment"
+        android:label="Riwayat"
+        tools:layout="@layout/fragment_riwayat" />
+
+    <fragment
+        android:id="@+id/navigation_formMasuk"
+        android:name="com.example.parkirtertib.FormMasukFragment"
+        android:label="Form Masuk Parkir"
+        tools:layout="@layout/fragment_form_masuk" />
+
+    <fragment
+        android:id="@+id/editProfileFragment"
+        android:name="com.example.parkirtertib.EditProfileFragment"
+        android:label="Edit Profil"
+        tools:layout="@layout/fragment_edit_profil" />
+
+</navigation>
